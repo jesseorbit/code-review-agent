@@ -1,0 +1,20 @@
+{
+  "name": "code-review-agent",
+  "version": "1.0.0",
+  "description": "Real-time code review agent for Claude Code",
+  "main": "dist/review-agent.js",
+  "scripts": {
+    "build": "tsc",
+    "setup": "npm run build && node dist/install.js",
+    "install-hooks": "node dist/install.js",
+    "uninstall-hooks": "node dist/uninstall.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
